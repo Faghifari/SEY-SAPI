@@ -2,12 +2,11 @@
 import streamlit as st
 
 ANGGOTA = [
-    {"nama": "Rizki Tanza Linuwih", "nim": "021002401020", "bagian": "Page 1: Beranda", "foto": None},
-    {"nama": "Arwa", "nim": "isi NIM", "bagian": "Page 2: Data & grafik", "foto": None},
-    {"nama": "Viola", "nim": "isi NIM", "bagian": "Page 3: Bandingkan", "foto": None},
-    {"nama": "Anggota 4", "nim": "isi NIM", "bagian": "Page 4: Profil anggota", "foto": None},
+    {"nama": "Alya Ghaniya Denita", "nim": "021002405010", "bagian": "Page 1: Beranda", "foto": None},
+    {"nama": "Nasywa Amalia", "nim": "021002405025", "bagian": "Page 2: Data & grafik", "foto": None},
+    {"nama": "Faghifari Algebra Santoso", "nim": "021002405028", "bagian": "Page 3: Bandingkan", "foto": None},
+    {"nama": "Muhammad Abid Izzan Bahrillana", "nim": "021002405029", "bagian": "Page 4: Profil anggota", "foto": None},
 ]
-# Foto: simpan file di folder yang sama, lalu isi, contoh: "arwa.jpg"
 
 st.title("Profil anggota")
 st.caption("Kelompok 5, 4 anggota")
