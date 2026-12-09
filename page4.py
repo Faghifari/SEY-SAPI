@@ -2,14 +2,14 @@
 import streamlit as st
 
 ANGGOTA = [
-    {"nama": "Alya Ghaniya Denita", "nim": "021002405010", "bagian": "Page 1: Beranda", "foto": alya.jpeg},
-    {"nama": "Nasywa Amalia", "nim": "021002405025", "bagian": "Page 2: Data & grafik", "foto": nasywa.jpeg},
-    {"nama": "Faghifari Algebra Santoso", "nim": "021002405028", "bagian": "Page 3: Bandingkan", "foto": gibran.jpeg},
-    {"nama": "Muhammad Abid Izzan Bahrillana", "nim": "021002405029", "bagian": "Page 4: Profil anggota", "foto": izan.jpeg},
+    {"nama": "Alya Ghaniya Denita", "nim": "021002405010", "bagian": "Page 1: Beranda", "foto": alya.jpg},
+    {"nama": "Nasywa Amalia", "nim": "021002405025", "bagian": "Page 2: Data & grafik", "foto": nasywa.jpg},
+    {"nama": "Faghifari Algebra Santoso", "nim": "021002405028", "bagian": "Page 3: Bandingkan", "foto": gibran.jpg},
+    {"nama": "Muhammad Abid Izzan Bahrillana", "nim": "021002405029", "bagian": "Page 4: Profil anggota", "foto": izan.jpg},
 ]
 
 st.title("Profil anggota")
-st.caption("Kelompok 5, 4 anggota")
+st.caption("Kelompok 6, 4 anggota")
 
 for kolom, a in zip(st.columns(4), ANGGOTA):
     with kolom, st.container(border=True):
