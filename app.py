@@ -8,28 +8,42 @@
 """
 Template source code tugas kelompok ELA6105
 """
-
 import streamlit as st
 
-st.set_page_config (
-    page_title="Kelompok 007",
-    page_icon="X",
-    layout="wide"
-)
+st.set_page_config(page_title="Indeks & Kripto", page_icon="📈", layout="wide")
 
-st.title("Proyek Kelompok 007")
-st.caption("Aplikasi streamlit kelompok 007")
+# ---------- Warna navy dan cream (berlaku untuk semua halaman) ----------
+NAVY = "#14213D"
+CREAM = "#F6EFDD"
+KARTU = "#FFFBF0"
+
+st.markdown(
+    f"""
+    <style>
+    .stApp, [data-testid="stAppViewContainer"] {{ background-color: {CREAM}; color: {NAVY}; }}
+    [data-testid="stHeader"] {{ background-color: {NAVY}; }}
+    [data-testid="stHeader"] * {{ color: {CREAM} !important; }}
+    h1, h2, h3, h4, p, label, span, li, small {{ color: {NAVY}; }}
+    [data-testid="stVerticalBlockBorderWrapper"] {{ background-color: {KARTU}; border-color: #D9CFB4; border-radius: 14px; }}
+    [data-testid="stMetric"] {{ background-color: transparent; }}
+    .stButton > button, .stDownloadButton > button {{ background-color: {NAVY}; color: {CREAM}; border: none; border-radius: 10px; }}
+    .stButton > button:hover, .stDownloadButton > button:hover {{ background-color: #2B3A67; color: {CREAM}; }}
+    [data-testid="stExpander"] {{ background-color: {KARTU}; border-radius: 12px; }}
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 pages = [
-    st.Page("page1.py", title="Home", icon="A"),
-    st.Page("page2.py", title="Data", icon='D'),
-    st.Page("page3.py", title="Visualisasi", icon='V'),
-    st.Page("page4.py", title="Profil", icon="P")
+    st.Page("page1.py", title="Beranda", icon="🏠"),
+    st.Page("page2.py", title="Data & grafik", icon="📊"),
+    st.Page("page3.py", title="Bandingkan", icon="⚖️"),
+    st.Page("page4.py", title="Profil anggota", icon="👤"),
 ]
 
-pg = st.navigation (
-    pages,
-    position = 'sidebar',
-    expanded = True
-)
+try:
+    pg = st.navigation(pages, position="top")  # menu di atas (Streamlit baru)
+except TypeError:
+    pg = st.navigation(pages)  # Streamlit lama: menu di samping
 
+pg.run()
