@@ -9,7 +9,7 @@ ANGGOTA = [
 ]
 
 st.title("Meet Our Team!")
-st.caption("Kelompok 6, 4 anggota")
+st.caption("Kelompok 3, 4 anggota")
 
 for kolom, a in zip(st.columns(4), ANGGOTA):
     with kolom, st.container(border=True):
