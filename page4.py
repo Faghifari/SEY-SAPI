@@ -26,7 +26,7 @@ ANGGOTA = [
         "nama": "Abid Izzan Bahrillana",
         "nim": "021002405029",
         "bagian": "Page 4: Profil anggota",
-        "foto": "izan1.jpeg"
+        "foto": "izzan1.jpeg"
     },
 ]
 
