@@ -8,7 +8,7 @@ ANGGOTA = [
     {"nama": "Abid Izzan Bahrillana", "nim": "021002405029", "bagian": "Page 4: Profil anggota", "foto": "izan1.jpeg"},
 ]
 
-st.title("Profil anggota")
+st.title("Meet Our Team!")
 st.caption("Kelompok 6, 4 anggota")
 
 for kolom, a in zip(st.columns(4), ANGGOTA):
